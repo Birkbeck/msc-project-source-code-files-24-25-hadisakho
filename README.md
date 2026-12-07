@@ -1,4 +1,5 @@
-# msc-project-source-code-files-24-25-hadisakho
+# HSBM vs SBM 
+
 msc-project-source-code-files-24-25-hadisakho created by GitHub Classroom
 
 Install all packages before loading them with library(). 
